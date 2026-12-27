@@ -9,6 +9,10 @@ clone the repository someplace you like, then copy it into your .vscode/extensio
 
 ## Current tunes
 
+### Copilot Chat
+
+2026: Retuned both the light and the dark versions to improve the contrast and readability of the github chat interfaces
+
 ### Python3
 
 The current tune works well for python3 and has the following features:
